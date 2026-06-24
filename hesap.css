@@ -1,0 +1,42 @@
+#hesapm{
+    
+    margin: 0 auto;
+    height: 570px;
+    width: 600px;
+    background-color: aqua;
+    border: 2px solid;
+    border-radius: 5px;
+    padding: 25px;
+    border-radius: 25px;
+    
+}
+
+#gosterge{
+    text-align: center;
+    padding: 10px 0px 10px 0px;
+}
+
+#sonuc{
+    border: 2px solid;
+    padding: 9px;
+    border-radius: 10px;
+    width: 80%;
+    text-align: center;
+    word-wrap: break-word;
+    font-size: 30px;
+}
+
+#butonlar{
+   text-align: center;
+
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    margin: 4px;
+    border-radius:5px;
+    background-color: burlywood;
+    outline: none;
+
+}
